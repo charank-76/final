@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>
+Resume Page
+        </title>
+        <script>
+            function loadData(){
+               var nameNode=document.getElementById("head");
+              // var name=nameNode
+                nameNode.style="font-family:cursive; font-size: 40px;color:blue; text-align:center;";
+              nameNode.innerHTML="Resume";
+                console.log(nameNode)
+
+              
+               var phoneNode=document.getElementById("name");
+                phoneNode.innerHTML=" Name : Charan";
+                 console.log(phoneNode)
+               
+                   var mailNode=document.getElementById("Email");
+                mailNode.innerHTML=" Email : abcd123@gmail.com";
+                 console.log(mailNode)
+
+                   var addNode=document.getElementById("adress");
+                addNode.innerHTML=" Address : Vittal, Mangalore";
+                 console.log(addNode)
+                
+                var headNode=document.getElementById("phone");
+                headNode.innerHTML=" Phone Number : 56674778438";
+                 console.log(headNode)
+            }
+            </script>
+    </head>
+    <body onload="loadData()">
+      <u> <h1 id="head"></u> </h1>
+<table>
+        <h2 id="name"></h2>
+        <h2 id="Email"></h2>
+        <h2 id="adress"></h2>
+        <h2 id="phone"></h2>
+        </table>
+</html>

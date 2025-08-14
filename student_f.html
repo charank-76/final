@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<head>
+  
+  <title>JS Course</title>
+  <script>
+    let userdata = [];
+
+    function greet() {
+      let usn = document.getElementById("usn").value;
+      let name = document.getElementById("name").value;
+      let age = document.getElementById("age").value;
+      let marks = document.getElementById("marks").value;
+
+      let student = {
+        usn,
+        name,
+        age,
+        marks
+      };
+
+      userdata.push(student);
+      console.log(student);
+      addStudent(student);
+    }
+
+    function addStudent(student) {
+      let studentNode = document.createElement("div");
+      studentNode.setAttribute("id", "studentlist");
+      studentNode.style =
+        "display:flex; flex-direction:column; align-items:center; justify-content:center; background-color:purple; width:300px; height:220px; margin:10px; border-radius:10px; color:white;";
+ document.body.appendChild(studentNode);
+      // Add student details
+      let nameNode = document.createElement("h2");
+      nameNode.innerText = student.name;
+      studentNode.appendChild(nameNode);
+
+      let usnNode = document.createElement("p");
+      usnNode.innerText = student.usn;
+      studentNode.appendChild(usnNode);
+
+      let ageNode = document.createElement("p");
+      ageNode.innerText = student.age;
+      studentNode.appendChild(ageNode);
+
+      let marksNode = document.createElement("p");
+      marksNode.innerText =student.marks;
+      studentNode.appendChild(marksNode);
+
+      document.getElementById("studentlist").appendChild(studentNode);
+    }
+  </script>
+</head>
+<body style="text-align: center; font-family: sans-serif;">
+   
+        
+  <h1>Student Details</h1><br>
+
+  <input id="usn" placeholder="Enter your USN"><br><br>
+  <input id="name" placeholder="Enter your Name"><br><br>
+  <input id="age" placeholder="Enter your Age"><br><br>
+  <input id="marks" placeholder="Enter your Marks"><br><br>
+  <button onclick="greet()">Submit</button>
+
+  <div id="studentlist" style="display: flex; flex-wrap: wrap; justify-content: center; margin-top: 20px;"></div>
+</body>
+</html>
